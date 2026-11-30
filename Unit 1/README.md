@@ -5,4 +5,5 @@ This folder contains Java practical programs based on:
 -Arrays
 -Operators and expressions
 -Conditional Statements
-Loops and jump statements
+-Loops and jump statements
+-Sorting Algorithms 
